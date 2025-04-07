@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <disablegclm>true</disablegclm>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Google.Cloud.Functions.Hosting" Version="2.2.1" />
+    <PackageReference Include="MESCIUS.ActiveReports.Export.Pdf.ja" Version="18.1.1" />
+    <PackageReference Include="MESCIUS.ActiveReports.ja" Version="18.1.1" />
+    <None Include="appsettings*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Fonts\ipag.ttf" />
+    <None Remove="Invoice_bluegray.rdlx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Fonts\ipag.ttf" />
+    <EmbeddedResource Include="Invoice_bluegray.rdlx" />
+  </ItemGroup>
+</Project>
